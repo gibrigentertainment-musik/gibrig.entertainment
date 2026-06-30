@@ -3,7 +3,11 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "node scripts/verify-static-site.mjs"
+    "build": "node scripts/verify-static-site.mjs",
+    "deploy": "wrangler deploy",
+    "preview": "wrangler dev"
   },
-  "devDependencies": {}
+  "devDependencies": {
+    "wrangler": "^4.105.0"
+  }
 }
